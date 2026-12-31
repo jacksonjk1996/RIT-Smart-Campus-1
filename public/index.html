@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light" data-bs-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Smart Campus Management System</title>
+  <link rel="stylesheet" href="/vendor/bootstrap/css/bootstrap.min.css" />
+  <link rel="stylesheet" href="/vendor/bootstrap-icons/bootstrap-icons.min.css" />
+  <link rel="stylesheet" href="/vendor/leaflet/leaflet.css" />
+  <link rel="stylesheet" href="/css/styles.css?v=2" />
+</head>
+<body>
+  <div id="app"></div>
+  <div id="toast-root" class="toast-container-fixed"></div>
+
+  <!-- Reusable Global Modal -->
+  <div class="modal fade" id="globalModal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-lg modal-dialog-centered modal-dialog-scrollable">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title fw-bold" id="globalModalTitle">Modal</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body" id="globalModalBody"></div>
+        <div class="modal-footer" id="globalModalFooter"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Local Vendor Scripts -->
+  <script src="/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="/vendor/chartjs/chart.umd.js"></script>
+  <script src="/vendor/leaflet/leaflet.js"></script>
+  <script src="/vendor/html5-qrcode/html5-qrcode.min.js"></script>
+  <script src="/socket.io/socket.io.js"></script>
+
+  <!-- Core App Engine -->
+  <script src="/js/core.js"></script>
+
+  <!-- Module Pages -->
+  <script src="/js/pages/dashboard.js"></script>
+  <script src="/js/pages/students.js"></script>
+  <script src="/js/pages/faculty.js"></script>
+  <script src="/js/pages/attendance.js"></script>
+  <script src="/js/pages/timetable.js"></script>
+  <script src="/js/pages/monitoring.js"></script>
+  <script src="/js/pages/bookings.js"></script>
+  <script src="/js/pages/events.js"></script>
+  <script src="/js/pages/dailyNews.js"></script>
+  <script src="/js/pages/complaints.js"></script>
+  <script src="/js/pages/grievances.js"></script>
+  <script src="/js/pages/digitalId.js"></script>
+  <script src="/js/pages/buses.js"></script>
+  <script src="/js/pages/exams.js"></script>
+  <script src="/js/pages/certificates.js"></script>
+  <script src="/js/pages/placements.js"></script>
+  <script src="/js/pages/labs.js"></script>
+  <script src="/js/pages/library.js"></script>
+  <script src="/js/pages/visitors.js"></script>
+  <script src="/js/pages/system.js"></script>
+
+  <!-- Boot Application -->
+  <script src="/js/app.js?v=4"></script>
+</body>
+</html>
